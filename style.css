@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+}
+.grid-wrapper{
+    display: grid;
+}
+
+.search-bar{
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 6px 12px;
+    max-width: 350px;
+    gap: 10px;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-right: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.search-bar button img {
+    width: 24px;
+    height: 24px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.search-bar input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+.sidebar{
+    background-color: lightblue;
+}
+
+.sidebar span {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+span > img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.sidebar span > .dashboard-img{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
