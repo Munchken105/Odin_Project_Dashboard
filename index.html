@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="grid-wrapepr">
+    <div class="grid-wrapper">
         <div class="header">
             <form class="search-bar" action="/search" method="get" role="search">
                 <button type="submit">
@@ -15,6 +15,7 @@
                 </button>
                 <input type="search" name="q" placeholder="type here to search" id="">
             </form>
+            <span class="top-right-header"><img src="images/notification.svg" alt=""> <img src="images/fern.jpg" alt=""> Tom I</span>
         </div>
         <div class="sidebar">
             <!--maybe flexbox for the inner components-->
@@ -34,15 +35,133 @@
                 <span><img src="images/privacy.svg" alt="">Privacy</span>
             </div>
         </div>
-        <div class="cards">
+        <h2 class="title">Your Projects</h2>
+        <div class="cards-grid">
+            <article class="card">
+                <div class="card-body">
+                    <h2>First Card</h2>
+                    <p class="card-text">Hi I love Black Ops 3 zombies</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <h2>Second Card</h2>
+                    <p class="card-text">I also like Black OPs 4 Zombies but less</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-body">
+                    <h2 class="card-title">Third Card</h2>
+                    <p class="card-text">I want to play Blood Reaver</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-body">
+                    <h2 class="card-title">Fourth Card</h2>
+                    <p class="card-text">I like to eat chicken tenders and fries</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <h2 class="card-title">Fifth Card</h2>
+                    <p class="card-text">I like eating Burritos</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+            <article class="card">
+                <div class="card-body">
+                    <h2 class="card-title">Sixth Card</h2>
+                    <p class="card-text"> I like Siege sometimes</p>
+                </div>
+                <div class="card-actions">
+                    <img src="images/bookmark.svg" alt="">
+                    <img src="images/eyes.svg" alt="">
+                    <img src="images/share.svg" alt="">
+                </div>
+            </article>
+
+
+
 
         </div>
-        <div class="announcments">
-
+        <div class="announcements">
+            <h2>Announcements</h2>
+            <div class="announcements-content">
+                <div class="announcement-item">
+                    <h3>Site Maintenance</h3>
+                    <p>ed aliquet blandit ante, eu faucibus erat varius vel. Sed id consequat odio, eu vulputate risus. Aliquam lacinia accumsan augue, vel tincidunt nibh efficitur nec. Aliquam condimentum dignissim risus nec lobortis. 
+                        Donec pulvinar, massa a lobortis semper, diam orci suscipit ligula, sit amet cursus ligula risus vel nisl. Maecenas et nulla at felis vehicula malesuada. 
+                        In rhoncus convallis nisi non consectetur.
+                    </p>
+                </div>
+                <div class="announcement-item">
+                    <h3>Community Share Day</h3>
+                    <p>
+                        Donec tempus, justo vel scelerisque aliquet, justo nibh posuere erat, eu fringilla nulla sapien in tortor. 
+                        Aliquam eget velit nec felis sollicitudin luctus. Aenean blandit, urna quis interdum imperdiet, urna quam tempor massa, nec tempus quam nunc eu diam.</p>
+                </div>
+                <div class="announcement-item">
+                    <h3>Updated Privacy Policy</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Vestibulum volutpat condimentum ligula ac consequat. Maecenas vulputate massa purus, sed auctor risus maximus in. 
+                        Etiam sollicitudin tristique tincidunt. Donec eget diam laoreet, consectetur dui quis, condimentum magna.
+                    </p>
+                </div>
+            </div>
         </div>
 
         <div class="trending">
-
+            <h2>Trending</h2>
+            <div class="trending-content">
+                <div class="trending-item">
+                    <h3>Site Maintenance</h3>
+                    <p>ed aliquet blandit ante, eu faucibus erat varius vel. Sed id consequat odio, eu vulputate risus. Aliquam lacinia accumsan augue, vel tincidunt nibh efficitur nec. Aliquam condimentum dignissim risus nec lobortis. 
+                        Donec pulvinar, massa a lobortis semper, diam orci suscipit ligula, sit amet cursus ligula risus vel nisl. Maecenas et nulla at felis vehicula malesuada. 
+                        In rhoncus convallis nisi non consectetur.
+                    </p>
+                </div>
+                <div class="trending-item">
+                    <h3>Community Share Day</h3>
+                    <p>
+                        Donec tempus, justo vel scelerisque aliquet, justo nibh posuere erat, eu fringilla nulla sapien in tortor. 
+                        Aliquam eget velit nec felis sollicitudin luctus. Aenean blandit, urna quis interdum imperdiet, urna quam tempor massa, nec tempus quam nunc eu diam.</p>
+                </div>
+                <div class="trending-item">
+                    <h3>Updated Privacy Policy</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Vestibulum volutpat condimentum ligula ac consequat. Maecenas vulputate massa purus, sed auctor risus maximus in. 
+                        Etiam sollicitudin tristique tincidunt. Donec eget diam laoreet, consectetur dui quis, condimentum magna.
+                    </p>
+                </div>
+            </div>
         </div>
         <!--https://www.svgrepo.com/collection/basic-alignment-and-alert-icons/6-->
     </div>

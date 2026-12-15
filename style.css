@@ -3,6 +3,14 @@ body{
 }
 .grid-wrapper{
     display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 280px;
+    grid-template-rows: auto auto 1fr 1fr;
+    grid-template-areas:  "sidebar header header"
+                "sidebar title announcements"
+                "sidebar cards announcements"
+                "sidebar cards trending";
+    min-height: 100vh;
+    background-color: #e2e8f0;
 }
 
 .search-bar{
@@ -11,8 +19,9 @@ body{
     border: 1px solid #ccc;
     border-radius: 20px;
     padding: 6px 12px;
-    max-width: 350px;
+    max-width: 1000px;
     gap: 10px;
+    grid-area: "search-bar";
 }
 
 .search-bar button {
@@ -39,8 +48,95 @@ body{
     font-size: 16px;
 }
 
+.header{
+    display: grid;
+    grid-area: header;
+    grid-template-areas:"search-bar search-bar top-right-header" ;
+    box-shadow: #ccc;
+    background-color: white;
+}
+
+.top-right-header {
+    display: flex;
+    grid-area: top-right-header;
+    gap: 15px;
+    justify-self: end;
+    margin-right: 60px;
+    font-weight: bold;
+}
+
+.cards-grid{
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    padding: 20px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    justify-content: space-between;
+    background-color: #fff;
+    border-left: 8px solid lightblue;
+    border-radius: 8px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    min-height: 200px;
+}
+
+.announcements{
+    grid-area: announcements;
+    background-color: #e2e8f0;
+}
+.announcements-content, .trending-content{
+    display: flex;
+    background-color: white;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+.announcement-item:not(:last-child), .trending-item:not(:last-child){
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.announcement-item h3, .trending-item h3{
+    margin: 8px 0 4px 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.announcement-item p, .trending-item p {
+    margin: 8px 0 8px 8px;
+}
+
+.trending {
+    grid-area:  trending;
+}
+
 .sidebar{
+    display:flex;
     background-color: lightblue;
+    grid-area: sidebar;
+    flex-direction: column;
+    gap: 30px;
+    font-weight: bold;
+}
+
+.card-actions{
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.title{
+    grid-area: title;
+    padding: 20px 20px 0 20px;
 }
 
 .sidebar span {
@@ -49,7 +145,9 @@ body{
     gap: 16px;
 }
 
-span > img{
+
+
+span > img, div > img{
     width: 24px;
     height: 24px;
     object-fit: contain;
